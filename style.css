@@ -1,0 +1,28 @@
+/* style.css */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Banner Image */
+.banner {
+  width: 960px;
+  height: 275px;
+  border: 1px solid black;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Navigation Links */
+.navbar {
+  margin: 10px 0;
+}
+
+.navbar a {
+  text-decoration: none;
+  margin: 0 10px;
+  color: purple;
+  font-weight: bold;
+}
